@@ -1,25 +1,34 @@
 import logo from './logo.svg';
 import './App.css';
+import Navbar from './Components/Navbar';
+import Textform from './Components/Textform'; 
+import About from './Components/About'
+import React from "react";
+
+
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+<>   
+<Navbar About="About-textutils"/>
+<div className="container">
+<Textform heading =" Enter your text to Analyze !"/>
+{/* <About/> */}
+
+
+
+</div>
+  </> 
+
+
+      
+
+    
   );
+
+
+
 }
 
 export default App;
